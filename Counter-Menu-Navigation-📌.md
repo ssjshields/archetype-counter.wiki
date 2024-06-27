@@ -2,9 +2,11 @@
 Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).
 
 ## Encountered (Count) 🔎
-> *Encountered Pokémon dynamically get loaded from the top 25 seen in battle. (Top 25 have been chosen for the counter menu due to performance reasons.)*
+> [!NOTE]
+Encountered Pokémon dynamically get loaded from the top 25 seen in battle. (Top 25 have been chosen for the counter menu due to performance reasons.)
 
-> *Selecting an existing Pokémon in the counter menu allows you to manually modify the specific encountered count.*
+> [!TIP]
+Selecting an existing Pokémon in the counter menu allows you to manually modify the specific encountered count.
 
 >- **`Encountered Type Count`**: Shows all of the encountered types the counter will track.
 >	- `Single Battle`: Displays the current count for all single battles encountered.
