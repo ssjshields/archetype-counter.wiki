@@ -1,7 +1,7 @@
 > [!NOTE]
 Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).
 
-### Encountered (Count) 🔎
+## Encountered (Count) 🔎
 > *Encountered Pokémon dynamically get loaded from the top 25 seen in battle. (Top 25 have been chosen for the counter menu due to performance reasons.)*
 
 > *Selecting an existing Pokémon in the counter menu allows you to manually modify the specific encountered count.*
@@ -16,15 +16,9 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 
 >- **`Reset Encountered Count`**: Resets the current hunt profile Encountered count to "0".
 
-</details>
-
 &nbsp;
 
 ## Egg (Count) 🐣
-<details>
-<summary>Click to expand</summary>
-
-&nbsp;
 >- **`Add +1`**: Adds a number value count of "1" to the total Egg count.
 
 >- **`Add +30`**: Adds a number value count of "30" to the total Egg count.
@@ -35,15 +29,9 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 
 >- **`Reset Egg Count`**: Resets the current hunt profile Egg count to "0".
 
-</details>
-
 &nbsp;
 
 ## Fossil (Count) 🐚
-<details>
-<summary>Click to expand</summary>
-
-&nbsp;
 >- **`Add +1`**: Adds a number value count of "1" to the total Fossil count.
 
 >- **`Add +30`**: Adds a number value count of "30" to the total Fossil count.
@@ -54,15 +42,9 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 
 >- **`Reset Fossil Count`**: Resets the current hunt profile Fossil count to "0".
 
-</details>
-
 &nbsp;
 
 ## Alpha / Legendary / Shiny ⭐
-<details>
-<summary>Click to expand</summary>
-
-&nbsp;
 >- **`Alpha (Count)`**:
 >	- `Change Alpha Count`:
 >	- `Reset Alpha Count`: Resets the current hunt profile Alpha count to "0".
@@ -75,16 +57,11 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 >	- `Change Shiny Count`:
 >	- `Reset Shiny Count`: Resets the current hunt profile Shiny count to "0".
 
-</details>
-
 &nbsp;
 
 ## Hunt (Hunt Profile) 📋
-<details>
-<summary>Click to expand</summary>
-
-&nbsp;
-> *Do NOT use the same word for different hunt profiles. Ensure hunt profile name is unique from the others.*
+> [!CAUTION]
+Do not use the same word for different hunt profiles. Ensure hunt profile name is unique from the others.
 
 >- **`Rename Current Hunt`**: Change the current hunt profile name to better organized specific hunts.
 
@@ -92,19 +69,15 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 
 >- **`Reset All Hunts`**: Resets all hunt profiles in the counter. (Warning: Please ensure you have backups of your current counts in all hunt profiles before utilizing the "Reset All Hunts" selection.)
 
-</details>
-
 &nbsp;
 
 ## Settings ⚙️
-
-<details>
-<summary>Click to expand</summary>
-
 ### Picture Mode
->- **`Primary`**: Uses built PrintWindow function wrapped in a dll file (PrintWindowStream.dll).
+>- **`Primary`**: Uses built PrintWindow function wrapped in a .dll file (PrintWindowStream.dll).
 
 >- **`Alternate (Debug)`**: Backup option if the Primary picture mode fails.
+
+&nbsp;
 
 ### Chinese Mode
 >- **`Off`**: Indicates the counter will not OCR scan the screenshot with Chinese recognition.
@@ -113,12 +86,16 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 
 >- **`Chinese Traditional`**: Indicates the counter will OCR scan the screenshot with Chinese recognition. (From Chinese in-game strings).
 
+&nbsp;
+
 ### Theme Mode
->- **`Auto`**: Sets the couner menu based on the Windows standard theme (Light/Dark).
+>- **`Auto`**: Sets the Counter menu based on the Windows standard theme (Light/Dark).
 
 >- **`Light`**: Manually overrides and sets the counter menu to "Light" theme.
 
 >- **`Dark`**: Manually overrides and sets the counter menu to "Dark" theme.
+
+&nbsp;
 
 ### Sprite Mode
 >- **`Default`**: Standard PokeMMO sprites used in counter menu & notifications.
@@ -131,6 +108,8 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 
 >- **`Shuffle`**: Shuffle PokeMMO sprites used in counter menu & notifications.
 
+&nbsp;
+
 ### Notify Mode
 >- **`Never`**: Windows toast notifications is turned off and will not trigger.
 
@@ -141,6 +120,8 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 >- **`Always`**:
 
 >- **`Set Milestone (Count)`**: Sets the specific number value count when to trigger the "By Total" or "By Pokémon". Ex: If the count is set to 10, then the Windows toast notification will trigger if the count reaches 10 by total or by Pokémon.
+
+&nbsp;
 
 ### Sorting Mode
 >- **`Encountered (Ascending)`**: Sorts the encountered list by Ascending order (lowest to highest).
@@ -159,13 +140,20 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 
 >- **`None`**: No sort is added in.
 
-### Overlay Mode
+&nbsp;
 
-<details>
-<summary>Click to see Overlay Settings</summary>
+### Overlay Mode
+>- **`On (Pokémon)`**: Shows a minimal but customizable GUI overlay for the current Pokémon count (Based on the "Sorting Mode").
+
+>- **`On (Total)`**: Shows a minimal but customizable GUI overlay for the total Encountered count.
+
+>- **`Off (System Tray)`**: No GUI overlay is displayed.
+
+>- **`Open Overlay Settings`**: Opens the "Config_OverlaySettings.txt" file that allows you to customize the GUI overlay.
 
 &nbsp;
 
+### Overlay Mode Settings
 >- **`Normal Symbol`**: The main symbol used for the GUI Overlay while outside of battle. This is a unicode character symbol.
 
 >- **`Normal Symbol`**: The busy symbol used for the GUI Overlay while inside of battle. This is a unicode character symbol.
@@ -174,7 +162,7 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 
 >- **`With Symbol`**: Sets whether or not to use the symbols on the GUI Overlay. True = ON / False = OFF
 
->- **`Multiline`**: Sets the GUI Overlay to show up to invididual Pokémon in the GUI list. (This will only display if using the "On (Pokémon)" option in the Overlay Mode.)
+>- **`Multiline`**: Sets the GUI Overlay to show up to individual Pokémon in the GUI list. (This will only display if using the "On (Pokémon)" option in the Overlay Mode.)
 
 >- **`Multiline Count`**: Ability to set/control the amount of encountered Pokémon displayed in Overlay Mode.
 
@@ -196,43 +184,35 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 
 >- **`Font Style`**: This property sets the style of the font, such as Normal, Italic, or Oblique. Italicized text has a slanted appearance compared to normal text. Oblique is similar to italic but uses a different algorithm to slant the characters. (String Name)
 
-</details>
-
->- **`On (Pokémon)`**: Shows a minimal but customizable GUI overlay for the current Pokémon count (Based on the "Sorting Mode").
-
->- **`On (Total)`**: Shows a minimal but customizable GUI overlay for the total Encountered count.
-
->- **`Off (System Tray)`**: No GUI overlay is displayed.
-
->- **`Open Overlay Settings`**: Opens the "Config_OverlaySettings.txt" file that allows you to customize the GUI overlay.
+&nbsp;
 
 ### Open PokeMMO
 >- **`Yes`**: Set to open PokeMMO when the counter is opened.
 
 >- **`No`**: Does not set PokeMMO to open when the counter is opened.
 
+&nbsp;
+
 ### Close PokeMMO
 >- **`Yes`**: Set to close PokeMMO when the counter is closed.
 
 >- **`No`**: Does not set PokeMMO to close when the counter is closed.
 
-### Show Failed Scans
->- **`Yes`**: Showed failed scans dialog to rectify failed ocr name scans from battle.
+&nbsp;
 
->- **`No`**: Disables the failed scan dialog (Reccomended not to turn this off).
+### Show Failed Scans
+>- **`Yes`**: Showed failed scans dialog to rectify failed OCR name scans from battle.
+
+>- **`No`**: Disables the failed scan dialog (Recommended not to turn this off).
+
+&nbsp;
 
 ### Uninstall
 > Dialog that allows FULL uninstall of the Archetype Counter. See [Removal](?tab=readme-ov-file#removal-%EF%B8%8F) for more info.
 
-</details>
-
 &nbsp;
 
 ## Support 🧡
-<details>
-<summary>Click to expand</summary>
-
-&nbsp;
 >- **`GitHub Readme`**:
 >	- github.com/ssjshields/archetype-counter
 
@@ -242,14 +222,9 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 >- **`Discord Link`**:
 >	- discord.gg/rYg7ntqQRY
 
-</details>
-
 &nbsp;
 
 ## Troubleshooting 🔌
-<details>
-<summary>Click to expand</summary>
-
 ### Open Debug Folder
 >- Opens the counter debug folder that holds .txt and .png file (Typically for the Archetype to further diagnose an issue).
 
@@ -264,15 +239,7 @@ Options will appear "grayed out" and cannot be accessed while the Counter is (BU
 ### Test Toast Notification
 >- Allows to you manually invoke the toast notifications to ensure they work and/or are turned on via the Windows system.
 
-</details>
-
 &nbsp;
 
 ## Exit ❌
-<details>
-<summary>Click to expand</summary>
-
-&nbsp;
 >- Closes the counter and all of its current processes.
-
-</details>
