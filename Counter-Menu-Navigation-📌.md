@@ -1,5 +1,4 @@
-> [!NOTE]
-Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).
+**Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).**
 
 ## Encountered (Count) 🔎
 > [!NOTE]
@@ -230,13 +229,20 @@ Do not use the same word for different hunt profiles. Ensure hunt profile name i
 ### Open Debug Folder
 >- Opens the counter debug folder that holds .txt and .png file (Typically for the Archetype to further diagnose an issue).
 
+&nbsp;
+
 ### Open Name Fix File
 >- Opens the "Config_PokemonNameFix.txt" file to manually add in failed name entries (Should not be needed with automated failed dialog scans to correct issue).
+
+&nbsp;
 
 ### Toggle Debug Window
 >- Give the ability to show the counter console window to help determine 
 
-> WARNING: Do not close the console window from the taskbar as it will close the exit the entire counter. Simply reselect the toggle option to make the console window disappear.
+> ![CAUTION]
+Do not close the console window from the taskbar- it will close the exit the entire counter. Simply reselect the toggle option to make the console window disappear.
+
+&nbsp;
 
 ### Test Toast Notification
 >- Allows to you manually invoke the toast notifications to ensure they work and/or are turned on via the Windows system.
