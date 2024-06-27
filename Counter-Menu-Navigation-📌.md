@@ -252,3 +252,5 @@ Do not close the console window from the taskbar- it will close the exit the ent
 
 ## Exit ❌
 >- Closes the counter and all of its current processes.
+
+&nbsp;
