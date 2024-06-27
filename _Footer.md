@@ -1,0 +1,1 @@
+Have questions? See the [FAQ](?tab=readme-ov-file#faq-) and [Counter Menu Navigation](?tab=readme-ov-file#counter-menu-navigation-) for more information before reaching out.
