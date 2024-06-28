@@ -61,6 +61,11 @@
 
 &nbsp;
 
+### Can I create a custom them for the Overlay Mode?
+> This was removed out going from v3 to the latest version, so no. But, many customization settings have been added to provide a unique experience for each individual user.
+
+&nbsp;
+
 ### How do I fix incorrect scanned Pokémon names with the 'Name Fix' file?
 > This should be done automatically via the counter when a scan fails and following the prompt. But, below is how to add manually.
 
