@@ -86,6 +86,8 @@
 
 > Open the Debug folders from the Debug submenu, attach the `.png` and `.txt` file.
 
+&nbsp;
+
 ### How do I make the Archetype Counter System Tray icon always visible?
 
 > This is controlled via the machine level by the user. Below is how to do this in Windows 11. If using Windows 10, you should be able to find the same option in the Settings.
