@@ -1,1 +1,1 @@
-Have questions? See the [FAQ](?tab=readme-ov-file#faq-) and [Counter Menu Navigation](?tab=readme-ov-file#counter-menu-navigation-) for more information before reaching out.
+Still have questions? Reach out via [Discord](https://discord.gg/rYg7ntqQRY) or [Open a GitHub issue](https://github.com/ssjshields/archetype-counter/issues/new).
