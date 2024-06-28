@@ -1,6 +1,6 @@
 **Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).**
 
-## Encountered (Count) 🔎
+## Encountered (Count) 
 > [!NOTE]
 Encountered Pokémon dynamically get loaded from the top 25 seen in battle. (Top 25 have been chosen for the counter menu due to performance reasons.)
 
@@ -19,7 +19,7 @@ Selecting an existing Pokémon in the counter menu allows you to manually modify
 
 &nbsp;
 
-## Egg (Count) 🐣
+## Egg (Count)
 >- **`Add +1`**: Adds a number value count of "1" to the total Egg count.
 
 >- **`Add +30`**: Adds a number value count of "30" to the total Egg count.
@@ -32,7 +32,7 @@ Selecting an existing Pokémon in the counter menu allows you to manually modify
 
 &nbsp;
 
-## Fossil (Count) 🐚
+## Fossil (Count)
 >- **`Add +1`**: Adds a number value count of "1" to the total Fossil count.
 
 >- **`Add +30`**: Adds a number value count of "30" to the total Fossil count.
@@ -45,7 +45,7 @@ Selecting an existing Pokémon in the counter menu allows you to manually modify
 
 &nbsp;
 
-## Alpha / Legendary / Shiny ⭐
+## Alpha / Legendary / Shiny
 >- **`Alpha (Count)`**:
 >	- `Change Alpha Count`:
 >	- `Reset Alpha Count`: Resets the current hunt profile Alpha count to "0".
@@ -60,7 +60,7 @@ Selecting an existing Pokémon in the counter menu allows you to manually modify
 
 &nbsp;
 
-## Hunt (Hunt Profile) 📋
+## Hunt (Hunt Profile)
 > [!CAUTION]
 Do not use the same word for different hunt profiles. Ensure hunt profile name is unique from the others.
 
@@ -72,7 +72,7 @@ Do not use the same word for different hunt profiles. Ensure hunt profile name i
 
 &nbsp;
 
-## Settings ⚙️
+## Settings
 ### Picture Mode
 >- **`Primary`**: Uses built PrintWindow function wrapped in a .dll file (PrintWindowStream.dll).
 
@@ -204,7 +204,7 @@ Do not use the same word for different hunt profiles. Ensure hunt profile name i
 ### Show Failed Scans
 >- **`Yes`**: Showed failed scans dialog to rectify failed OCR name scans from battle.
 
->- **`No`**: Disables the failed scan dialog (Recommended not to turn this off).
+>- **`No`**: Disables the failed scan dialog (Not recommended).
 
 &nbsp;
 
@@ -213,7 +213,7 @@ Do not use the same word for different hunt profiles. Ensure hunt profile name i
 
 &nbsp;
 
-## Support 🧡
+## Support
 >- **`GitHub Readme`**:
 >	- github.com/ssjshields/archetype-counter
 
@@ -250,7 +250,7 @@ Do not close the console window from the taskbar- it will close the exit the ent
 
 &nbsp;
 
-## Exit ❌
+## Exit
 >- Closes the counter and all of its current processes.
 
 &nbsp;
