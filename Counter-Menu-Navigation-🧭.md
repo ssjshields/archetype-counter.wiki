@@ -238,7 +238,7 @@ Do not use the same word for different hunt profiles. Ensure hunt profile name i
 
 ### Toggle Debug Window
 > [!CAUTION]
-Do not close the console window from the taskbar- it will close the exit the entire counter. Simply reselect the toggle option to make the console window disappear.
+Do not close the console window from the taskbar- it will exit the entire counter. Simply reselect the toggle option to make the console window disappear.
 
 >- Toggle the ability to show the counter console window to help troubleshoot
 
