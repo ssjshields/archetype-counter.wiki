@@ -1,13 +1,13 @@
-- Regular / Horde encounters
+> - Regular / Horde encounters
 
-- Shiny encounters
+> - Shiny encounters
 
-- Alpha encounters
+> - Alpha encounters
 
-- Legendary encounters
+> - Legendary encounters
 
-- Safari encounters 
+> - Safari encounters 
 
-- Eggs (Manual)
+> - Eggs (Manual)
 
-- Fossils (Manual)
+> - Fossils (Manual)
