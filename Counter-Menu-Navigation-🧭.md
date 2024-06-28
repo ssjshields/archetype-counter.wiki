@@ -1,3 +1,6 @@
+> [!TIP]
+Right click on the Archetype Counter system tray icon to activate the counter menu. 😉
+
 > #### Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).
 
 ## Encountered (Count) 
