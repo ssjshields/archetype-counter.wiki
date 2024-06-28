@@ -1,4 +1,4 @@
-### `Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).`
+#### `Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).`
 
 ## Encountered (Count) 
 > [!NOTE]
