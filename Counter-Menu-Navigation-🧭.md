@@ -9,9 +9,7 @@ Selecting an existing Pokémon in the counter menu allows you to manually modify
 
 >- **`Encountered Type Count`**: Shows all of the encountered types the counter will track.
 >	- `Single Battle`: Displays the current count for all single battles encountered.
-
 >	- `Double Battle`: Displays the current count for all double battles encountered.
-
 >	- `Triple Battle`: Displays the current count for all triple battles encountered.
 >	- `Horde Battle`: Displays the current count for all horde battles encountered.
 
