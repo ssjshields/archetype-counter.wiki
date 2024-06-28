@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/ssjshields/archetype-counter/.github/images/main_logo.png">
+  <img src="https://github.com/ssjshields/archetype-counter/blob/main/.github/images/main_logo.png">
 </p>
 
 Welcome to the archetype-counter wiki!
