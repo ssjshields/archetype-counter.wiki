@@ -1,3 +1,5 @@
+## Automatic tracking
+
 > - Regular / Horde encounters
 
 > - Shiny encounters
@@ -8,6 +10,8 @@
 
 > - Safari encounters 
 
-> - Eggs (Manual)
+## Manual tracking (click to increase, set number etc.)
 
-> - Fossils (Manual)
+> - Eggs
+
+> - Fossils
