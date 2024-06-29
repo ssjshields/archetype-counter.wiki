@@ -1,5 +1,5 @@
 > [!TIP]
-Right-click on the Archetype Counter system tray icon to activate the counter menu.
+Right-click on the [Archetype Counter System Tray icon](https://github.com/ssjshields/archetype-counter/wiki/Counter-System-Tray-Icon-%F0%9F%92%A1) to activate the counter menu.
 
 > Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).
 
@@ -228,7 +228,7 @@ Do not use the same word for different hunt profiles. Ensure hunt profile name i
 
 &nbsp;
 
-## Troubleshooting 🔌
+## Troubleshooting
 ### Open Debug Folder
 >- Opens the counter debug folder that holds .txt and .png file (Typically for the Archetype to further diagnose an issue).
 
