@@ -1,5 +1,8 @@
 ## Automatic tracking
 
+> ![TIP]
+See [Encountered Count options](https://github.com/ssjshields/archetype-counter/wiki/Counter-Menu-Navigation#encountered-count) for more information.
+
 > - Regular / Horde encounters
 
 > - Shiny encounters
