@@ -100,3 +100,13 @@
 ![image](https://github.com/ssjshields/archetype-counter/assets/107812919/93709d64-9b01-4361-99f2-081edcb89270)
 
 &nbsp;
+
+### How can I transfer Hunt Profiles from v3 to v4?
+
+1. Navigate to `\src\stored\Profile*\Config_Profile*_Encountered.txt`, add Pokémon using the following format: `#dex number - Pokémon (count)`
+
+   - Example: `#132 - Ditto (24)`
+
+2. Open the `Config_Profile*.txt` and add your total numerical count to `Encountered_Count=`
+
+&nbsp;
