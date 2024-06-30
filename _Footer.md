@@ -1,1 +1,1 @@
-Have questions? Reach out via [Discord](https://discord.gg/rYg7ntqQRY) or [Open a GitHub issue](https://github.com/ssjshields/archetype-counter/issues/new).
+Reviewed the Wiki already? Have questions or need help? [Open a GitHub issue](https://github.com/ssjshields/archetype-counter/issues/new) or reach out via [Discord](https://discord.gg/rYg7ntqQRY).
