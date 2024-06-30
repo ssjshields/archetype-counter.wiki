@@ -4,3 +4,5 @@
 <p align="center">
 Welcome to the Archetype Counter wiki!
 </p>
+
+&nbsp;
