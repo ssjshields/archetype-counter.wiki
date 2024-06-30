@@ -1,6 +1,6 @@
 ## Automatic tracking
 
-> ![TIP]
+> [!TIP]
 See [Encountered Count options](https://github.com/ssjshields/archetype-counter/wiki/Counter-Menu-Navigation#encountered-count) for more information.
 
 > - Regular / Horde encounters
@@ -13,8 +13,12 @@ See [Encountered Count options](https://github.com/ssjshields/archetype-counter/
 
 > - Safari encounters 
 
+&nbsp;
+
 ## Manual tracking (click to increase, set number etc.)
 
 > - Eggs
 
 > - Fossils
+
+&nbsp;
