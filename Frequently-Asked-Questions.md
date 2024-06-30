@@ -103,10 +103,11 @@
 
 ### How can I transfer Hunt Profiles from v3 to v4?
 
-1. Navigate to `\src\stored\Profile*\Config_Profile*_Encountered.txt`, add Pokémon using the following format: `#dex number - Pokémon (count)`
+> 1. Navigate to `\src\stored\Profile*\Config_Profile*_Encountered.txt`, add Pokémon using the following format: `#dex number - Pokémon (count)`
 
-   - Example: `#132 - Ditto (24)`
+> [!TIP]
+Example format: `#132 - Ditto (24)`
 
-2. Open the `Config_Profile*.txt` and add your total numerical count to `Encountered_Count=`
+> 2. Open the `Config_Profile*.txt` and add your total numerical count to `Encountered_Count=`
 
 &nbsp;
