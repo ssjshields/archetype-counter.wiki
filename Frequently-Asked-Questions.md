@@ -1,11 +1,20 @@
 ### How does the Counter work?
-> [OCR](https://www.ibm.com/blog/optical-character-recognition/) and several other utilities are used to scan screenshots of monster names and compares them against a list
+> [OCR](https://www.ibm.com/blog/optical-character-recognition/) and several other utilities are used to scan screenshots of monster names and compares them against a list.
 
-> Monster nameplates processed using images passed through [ImageMagick](https://imagemagick.org/index.php) formula by realmadrid1809 + additional logic cleanup in PowerShell
+> Monster nameplates processed using images passed through [ImageMagick](https://imagemagick.org/index.php) formula by realmadrid1809 + additional logic cleanup in PowerShell.
 
-> Utilities scripted with PowerShell 5.1 by AnonymousPoke
+> Utilities scripted with PowerShell 5.1 by AnonymousPoke.
 
 &nbsp;
+
+### Can I use custom string mods?
+
+> Yes, but you cannot modify the battle nameplates strings. The Counter will not work properly. The following images are examples of string mods we do not support.
+
+![string_image](https://github.com/ssjshields/archetype-counter/assets/88489119/6e1db9f9-6d6f-42b5-9a7f-445ed5ebe713)
+
+![string_image2](https://github.com/ssjshields/archetype-counter/assets/88489119/9706ef10-56a5-4cca-803c-09cd09c6b44e)
+
 
 ### Does the counter work on Linux, MacOS or mobile?
 > Unfortunately no - the Counter utilizes built in WinForms in Powershell + Tesseract OCR & ImageMagick.
