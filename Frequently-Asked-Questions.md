@@ -104,7 +104,7 @@ Example format: `GastE; Blank`
 
 &nbsp;
 
-### Can I convert data from other counters?
+### Can I import data from other counters?
 
 > 1. Navigate to `\src\stored\Profile*\Config_Profile*_Encountered.txt`, add Pokémon using the following format: `#dex number - Pokémon (count)`
 
