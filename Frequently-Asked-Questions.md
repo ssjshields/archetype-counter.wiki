@@ -58,13 +58,6 @@
 
 &nbsp;
 
-### Can I convert data from other counters?
-> Yes, but only the total encountered count.
-
-> Manually editing profiles may cause corruption - located in `<Profile Name>\Config_<Profile Name>.txt`
-
-&nbsp;
-
 ### When I go into battle, the counter does not count or go busy. What do I do?
 > Jump on our discord so we can look to resolve the issue.
 
@@ -111,7 +104,7 @@ Example format: `GastE; Blank`
 
 &nbsp;
 
-### How can I transfer Hunt Profiles from v3 to v4?
+### Can I convert data from other counters?
 
 > 1. Navigate to `\src\stored\Profile*\Config_Profile*_Encountered.txt`, add Pokémon using the following format: `#dex number - Pokémon (count)`
 
