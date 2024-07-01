@@ -44,7 +44,7 @@
 &nbsp;
 
 ### How are Eggs and Fossils tracked?
-> They are not tracked. You will need to manually set the count within the counter menu.
+> You will need to manually set the count within the counter menu.
 
 &nbsp;
 
@@ -89,7 +89,8 @@
 ### How do I manually remove additional characters/symbols from the failed scan?
 > Open up the 'Name Fix' file from the counter menu and take the partial/incorrect text and place on the left hand side of the semi-colon and then place the word 'Blank' on the right hand side of the semi-colon
 
-> `(Ex: GastE; Blank)`
+> [!TIP]
+Example format: `GastE; Blank`
 
 > When a 'Blank' is provided on the right hand side of the semi-colon, this indicates the counter to completely remove that specific text - You will need to turn the counter OFF and then back ON for these changes to take effect
 
