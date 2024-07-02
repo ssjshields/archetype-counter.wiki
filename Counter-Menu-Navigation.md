@@ -1,5 +1,5 @@
 > [!TIP]
-Right-click on the [Archetype Counter System Tray icon](https://github.com/ssjshields/archetype-counter/wiki/Counter-System-Tray-Icon-%F0%9F%92%A1) to activate the counter menu.
+Right-click on the [Archetype Counter System Tray icon](https://github.com/ssjshields/archetype-counter/wiki/Counter-System-Tray-Icon) to activate the counter menu.
 
 > Options will appear "grayed out" and cannot be accessed while the Counter is (BUSY).
 
