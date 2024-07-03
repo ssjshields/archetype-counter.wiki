@@ -120,7 +120,7 @@ Example format: `#132 - Ditto (24)`
 > [!TIP]
 Unless otherwise specifically stated in an update, you can copy / paste your old Hunt Profiles into the new version.
 
-> 1. [Download](https://github.com/ssjshields/archetype-counter/archive/refs/heads/main.zip) the Counter latest files.
+> 1. [Download](https://github.com/ssjshields/archetype-counter/archive/refs/heads/main.zip) the latest Counter files.
 
 > 2. Navigate to `\src\stored\` and backup your Hunt Profile folders.
 
