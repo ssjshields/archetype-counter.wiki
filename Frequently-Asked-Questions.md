@@ -76,7 +76,8 @@
 
 > When a monster is incorrectly scanned via OCR, you take the 'failed' name and place it on the left hand side of the semi-colon and then take the correct monster name and place to the right of the semi-colon.
 
-> `(Ex: Gastiy; Gastly)`
+> [!TIP]
+Example format: `Gastiy; Gastly`
 
 > You will need to restart the counter for these changes to take effect.
 
@@ -101,7 +102,7 @@ Example format: `GastE; Blank`
 &nbsp;
 
 ### Can I create custom themes for the Overlay Mode?
-> This was a feature present in Version 3 that was removed in Version 4. However, many customization and quality of life settings have been added to provide a unique experience for each individual user. Version 3 has multiple bugs and performance issues which will not be addressed, we do not recommend using it and we will not provide support for it. If you still want to access Version 3, it can be downloaded [here](https://github.com/ssjshields/archetype-counter/tree/legacy).
+> This was a feature present in Version 3 that was removed in Version 4. However, many customization and quality of life settings have been added to provide a unique experience for each individual user. Version 3 has multiple bugs and performance issues which will not be addressed, we do not recommend using it and we will not provide support for it. If you still want to access Version 3, it can be found [here](https://github.com/ssjshields/archetype-counter/tree/legacy).
 
 &nbsp;
 
