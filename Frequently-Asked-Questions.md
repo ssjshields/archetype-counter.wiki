@@ -118,7 +118,7 @@ Example format: `#132 - Ditto (24)`
 ### How do I update the Counter?
 
 > [!TIP]
-Unless otherwise specifically stated in release notes, you can copy / paste your old Hunt Profiles into the new version.
+Unless otherwise specifically stated in an update, you can copy / paste your old Hunt Profiles into the new version.
 
 > 1. [Download](https://github.com/ssjshields/archetype-counter/archive/refs/heads/main.zip) the Counter latest files.
 
