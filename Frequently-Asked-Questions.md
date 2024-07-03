@@ -66,13 +66,13 @@
 
 &nbsp;
 
-### When I go into battle, the counter does not count or go busy. What do I do?
+### When I go into battle, the Counter does not count or go busy. What do I do?
 > Jump on our discord so we can look to resolve the issue.
 
 &nbsp;
 
-### Can I create a custom them for the Overlay Mode?
-> This was removed out going from v3 to the latest version, so no. But, many customization settings have been added to provide a unique experience for each individual user.
+### Can I create custom themes for the Overlay Mode?
+> This was a feature present in Version 3 that was removed in Version 4. However, many customization and quality of life settings have been added to provide a unique experience for each individual user. Version 3 has multiple bugs and performance issues which will not be addressed, we do not recommend using it, but it can be downloaded [here](https://github.com/ssjshields/archetype-counter/tree/legacy).
 
 &nbsp;
 
