@@ -114,3 +114,18 @@ Example format: `#132 - Ditto (24)`
 > 2. Open the `Config_Profile*.txt` and add your total numerical count to `Encountered_Count=`
 
 &nbsp;
+
+### How do I update the Counter?
+
+> [!TIP]
+Unless otherwise specifically stated in release notes, you can copy / paste your old Hunt Profiles into the new version.
+
+> 1. [Download](https://github.com/ssjshields/archetype-counter/archive/refs/heads/main.zip) the Counter latest files.
+
+> 2. Navigate to `\src\stored\` and backup your Hunt Profile folders.
+
+> 3. Delete the old version entirely and extract into `PokeMMO\data\mods` like a normal fresh install
+
+> 4. Navigate to `\src\stored\` and paste or drag your backed up Hunt Profiles into the new version.
+
+&nbsp;
