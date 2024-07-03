@@ -1,9 +1,21 @@
+### How can I report a bug?
+> Before creating a report, review the [Readme](https://github.com/ssjshields/archetype-counter), this Wiki and [the existing issues](https://github.com/ssjshields/archetype-counter/issues)
+
+> Open the Debug folders from the Debug submenu, attach the `.png` and `.txt` file.
+
+&nbsp;
+
 ### How does the Counter work?
 > [OCR](https://www.ibm.com/blog/optical-character-recognition/) and several other utilities are used to scan screenshots of monster names and compares them against a list.
 
 > Monster nameplates processed using images passed through [ImageMagick](https://imagemagick.org/index.php) formula by realmadrid1809 + additional logic cleanup in PowerShell.
 
 > Utilities scripted with PowerShell 5.1 by AnonymousPoke.
+
+&nbsp;
+
+### Does the counter work on Linux, MacOS or mobile?
+> Unfortunately no - the Counter utilizes built in WinForms in Powershell + Tesseract OCR & ImageMagick.
 
 &nbsp;
 
@@ -15,21 +27,17 @@
 
 ![string_image2](https://github.com/ssjshields/archetype-counter/assets/88489119/9706ef10-56a5-4cca-803c-09cd09c6b44e)
 
-
-### Does the counter work on Linux, MacOS or mobile?
-> Unfortunately no - the Counter utilizes built in WinForms in Powershell + Tesseract OCR & ImageMagick.
-
 &nbsp;
 
 ### Does this work with custom PokeMMO client themes?
 > Yes, it will work with all custom themes, but the monster nameplate text will be modified to be OCR compatible.
 
-> Client theme.xml, font values and graphical assets (AC folder) are inserted into the currently installed theme list.
+> Client `theme.xml` font values and graphical assets (AC folder) are inserted into the currently installed theme list.
 
 &nbsp;
 
 ### Does the Counter track Shiny Pokémon?
-> Yes it does and it will also provide a prompt indicating a shiny is on the screen (Extra layer to prevent defeating or running from the shiny).
+> Yes it does and it will also provide a prompt indicating a shiny is on the screen (extra step to prevent defeating or running from the shiny).
 
 &nbsp;
 
@@ -86,13 +94,6 @@
 Example format: `GastE; Blank`
 
 > When a 'Blank' is provided on the right hand side of the semi-colon, this indicates the counter to completely remove that specific text - You will need to turn the counter OFF and then back ON for these changes to take effect
-
-&nbsp;
-
-### How can I report a bug?
-> Before creating a report, review this readme and [the existing issues](https://github.com/ssjshields/archetype-counter/issues)
-
-> Open the Debug folders from the Debug submenu, attach the `.png` and `.txt` file.
 
 &nbsp;
 
