@@ -66,13 +66,8 @@
 
 &nbsp;
 
-### When I go into battle, the Counter does not count or go busy. What do I do?
-> Jump on our discord so we can look to resolve the issue.
-
-&nbsp;
-
-### Can I create custom themes for the Overlay Mode?
-> This was a feature present in Version 3 that was removed in Version 4. However, many customization and quality of life settings have been added to provide a unique experience for each individual user. Version 3 has multiple bugs and performance issues which will not be addressed, we do not recommend using it and we will not provide support for it. If you still want to access Version 3, it can be downloaded [here](https://github.com/ssjshields/archetype-counter/tree/legacy).
+### When I go into battle, the Counter does not change from idle (gray) state. What do I do?
+> Open a [GitHub Issue](https://github.com/ssjshields/archetype-counter/issues) and attach the [debug files](https://github.com/ssjshields/archetype-counter/wiki/Frequently-Asked-Questions/_edit#how-can-i-report-a-bug) with your report.
 
 &nbsp;
 
@@ -102,6 +97,11 @@ Example format: `GastE; Blank`
 > This is controlled via the machine level by the user. Below is how to do this in Windows 11. If using Windows 10, you should be able to find the same option in the Settings.
 
 ![image](https://github.com/ssjshields/archetype-counter/assets/107812919/93709d64-9b01-4361-99f2-081edcb89270)
+
+&nbsp;
+
+### Can I create custom themes for the Overlay Mode?
+> This was a feature present in Version 3 that was removed in Version 4. However, many customization and quality of life settings have been added to provide a unique experience for each individual user. Version 3 has multiple bugs and performance issues which will not be addressed, we do not recommend using it and we will not provide support for it. If you still want to access Version 3, it can be downloaded [here](https://github.com/ssjshields/archetype-counter/tree/legacy).
 
 &nbsp;
 
