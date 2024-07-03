@@ -21,7 +21,7 @@
 
 ### Can I use custom string mods?
 
-> Yes, but you cannot modify the battle nameplate strings. The Counter will not work properly. The following images are examples of string mods we do not support.
+> Yes, but you **cannot modify the battle nameplate strings**. The Counter will not work properly. The following images are examples of string mods we do not support.
 
 ![string_image](https://github.com/ssjshields/archetype-counter/assets/88489119/6e1db9f9-6d6f-42b5-9a7f-445ed5ebe713)
 
