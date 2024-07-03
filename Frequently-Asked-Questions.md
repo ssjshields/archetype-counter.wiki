@@ -102,7 +102,7 @@ Example format: `GastE; Blank`
 &nbsp;
 
 ### Can I create custom themes for the Overlay Mode?
-> This was a feature present in Version 3 that was removed in Version 4. However, many customization and quality of life settings have been added to provide a unique experience for each individual user. Version 3 has multiple bugs and performance issues which will not be addressed, we do not recommend using it and we will not provide support for it. If you still want to access Version 3, it can be found [here](https://github.com/ssjshields/archetype-counter/tree/legacy).
+> This was a feature present in Version 3 that was removed in Version 4. However, many [customization and quality of life settings](https://github.com/ssjshields/archetype-counter/wiki/Counter-Menu-Navigation#overlay-mode-settings) have been added to provide a unique experience for each individual user. Version 3 has multiple bugs and performance issues which will not be addressed, we do not recommend using it and we will not provide support for it. If you still want to access Version 3, it can be found [here](https://github.com/ssjshields/archetype-counter/tree/legacy).
 
 &nbsp;
 
