@@ -1,5 +1,5 @@
 ## Convenient Notifications 🚨 
-  > - Optional Windows toast notifications for tracking counts.
+  > - Optional Windows Toast Notifications for tracking counts.
   > - Multiple sorting and notification modes for seamless navigation.
   > - Set custom notification Milestones to track your progress the way you want.
 
