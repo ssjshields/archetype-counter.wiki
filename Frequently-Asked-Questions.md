@@ -106,6 +106,13 @@ Example format: `GastE; Blank`
 
 &nbsp;
 
+### How do I use OBS or StreamLabs with Archetype Counter?
+> Ensure you are using Windows Capture and the properties Window is "Archetype Counter GUI Overlay" and Capture Mode is "Window 10 (1903 and up)".
+
+![image](https://github.com/ssjshields/archetype-counter/assets/174646192/ae6894ec-2704-4833-a1e5-e22b7456f9df)
+
+&nbsp;
+
 ### Can I import count data from other applications?
 
 > 1. Navigate to `\src\stored\Profile*\Config_Profile*_Encountered.txt`, add Pokémon using the following format: `#dex number - Pokémon (count)`
