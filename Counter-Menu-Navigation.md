@@ -65,6 +65,9 @@ Selecting an existing Pokémon in the counter menu allows you to manually modify
 
 ## Hunt (Hunt Profile)
 > [!CAUTION]
+Do not use characters such as parenthesis `( )`, brackets `[ ]`, etc. in profile names.
+
+> [!CAUTION]
 Do not use the same word for different hunt profiles. Ensure hunt profile name is unique from the others.
 
 >- **`Rename Current Hunt`**: Change the current hunt profile name to better organized specific hunts.
