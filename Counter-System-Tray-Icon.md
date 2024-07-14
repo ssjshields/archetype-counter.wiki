@@ -1,8 +1,10 @@
 > [!NOTE]
-Archetype Counter is displayed in the "System Tray" on the Windows taskbar. 
+Archetype Counter is displayed in the "System Tray" on the Windows Taskbar.
 
+![image](https://github.com/user-attachments/assets/5873f14f-a76f-48ea-bf22-106f2476157f)
+ 
 > [!TIP]
-The taskbar icon can be pinned directly to the taskbar (where sound control, wifi / ethernet icons etc. are displayed.)
+The taskbar icon can be (dragged) and pinned directly to the Taskbar (where sound control, wifi / ethernet icons etc. are displayed.)
 
 ## Startup
 ![startup](https://github.com/ssjshields/archetype-counter/assets/88489119/88bedd7b-2c2f-4806-a711-e76115612475)
