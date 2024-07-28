@@ -19,6 +19,11 @@
 
 &nbsp;
 
+### Can I use ReShade?
+> No, it interferes with the way Archetype processes screenshots of the PokeMMO window.
+
+&nbsp;
+
 ### Can I use custom string mods?
 
 > Yes, but you **cannot modify the battle nameplate strings**. The Counter will not work properly. The following images are examples of string mods we do not support.
