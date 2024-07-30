@@ -32,6 +32,9 @@
 
 ![string_image2](https://github.com/ssjshields/archetype-counter/assets/88489119/9706ef10-56a5-4cca-803c-09cd09c6b44e)
 
+![string_image3](https://github.com/user-attachments/assets/182ab1a8-ed20-4aa7-b23e-208609aca11b)
+
+
 &nbsp;
 
 ### Does this work with custom PokeMMO client themes?
